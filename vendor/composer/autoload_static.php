@@ -7,7 +7,7 @@ namespace Composer\Autoload;
 class ComposerStaticInit7e82a63238ee31f496a714ce231085ba
 {
     public static $files = array (
-        'bc0af1337b39f0d750e835f5263eb646' => __DIR__ . '/..' . '/yahnis-elsts/plugin-update-checker/load-v5p7.php',
+        'd7b84b18862ca404853ecae4a88762f0' => __DIR__ . '/..' . '/yahnis-elsts/plugin-update-checker/load-v6p0.php',
     );
 
     public static $classMap = array (
