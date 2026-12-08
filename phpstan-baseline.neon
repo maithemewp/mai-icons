@@ -1,0 +1,19 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Constant MAI_ICONS_PLUGIN_DIR not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: mai-icons.php
+
+		-
+			message: '#^Constant MAI_ICONS_PLUGIN_URL not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: mai-icons.php
+
+		-
+			message: '#^Static property Mai_Icons_Plugin\:\:\$instance \(Mai_Icons_Plugin\) in isset\(\) is not nullable\.$#'
+			identifier: isset.property
+			count: 1
+			path: mai-icons.php
