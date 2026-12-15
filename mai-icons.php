@@ -6,6 +6,7 @@
  * Description:     The required plugin for icons in Mai child themes.
  * Version:         2.2.2
  * Requires PHP:    8.1
+ * Tested up to:    7.2
  *
  * Author:          BizBudding
  * Author URI:      https://bizbudding.com
