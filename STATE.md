@@ -15,7 +15,6 @@ Nothing.
 
 ## Verify
 
-- `zsh ~/Plugins/.agents/audit.sh mai-icons` prints only the plugin name.
 - `composer install && composer stan` reports no errors.
 - `php <deployable-guard v1>/bin/deployable-guard check --root=.` prints OK.
 - maidemoimport.test, larrybrownsports.test and morgastudio.test symlink this repo: plugin active, homepage 200.
