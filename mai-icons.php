@@ -4,7 +4,7 @@
  * Plugin Name:     Mai Icons
  * Plugin URI:      https://bizbudding.com/mai-theme/
  * Description:     The required plugin for icons in Mai child themes.
- * Version:         2.2.2
+ * Version:         2.2.3
  * Requires PHP:    8.1
  * Tested up to:    7.2
  *
@@ -104,7 +104,7 @@ final class Mai_Icons_Plugin {
 	private function setup_constants() {
 		// Plugin version.
 		if ( ! defined( 'MAI_ICONS_VERSION' ) ) {
-			define( 'MAI_ICONS_VERSION', '2.2.2' );
+			define( 'MAI_ICONS_VERSION', '2.2.3' );
 		}
 
 		// Plugin Folder Path.
